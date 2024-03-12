@@ -287,7 +287,7 @@ contract LightAccountTest is Test {
                     bytes32(uint256(uint160(0x0000000071727De22E5E9d8BAf0edAc6f37da032)))
                 )
             ),
-            0xbb16617edd0a177192b9a37ddb37f7783ae99a0cd21d53607df759ded54e024c
+            0x3bc154d32c096215e957ca99af52e83275464261e8cbe90d8da1df052c89947a
         );
     }
 
